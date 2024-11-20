@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      display: flex;
+      min-height: 100vh;
+      flex-direction: column;
+      justify-content: space-between;
+      font-family: "Roc Grotesk", sans-serif;
+      background-color: #d9e6f2;
+      margin: 0;
+      box-sizing: border-box;
+    }
+    .container {
+      flex-grow: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      max-width: 600px;
+      width: 100%;
+      border-top-left-radius: 10px;
+      border-top-right-radius: 10px;
+      background-color: white;
+      margin: 0 auto;
+      margin-top: 20px;
+    }
+    .header {
+      text-align: center;
+      max-width: 100%;
+      width: 100%;
+    }
+    .header img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 0 auto;
+    }
+    .content {
+      flex-grow: 1;
+      margin-left: 25px;
+      margin-right: 25px;
+      margin-top: 50px;
+    }
+    .footer {
+      text-align: center;
+      font-size: 12px;
+      color: #777777;
+    }
+    .btn {
+      padding: 1.3em 3em;
+      font-size: 12px;
+      font-family: 'Roc Grotesk', sans-serif;
+      letter-spacing: 2.5px;
+      font-weight: 500;
+      color: #ffffff;
+      background-color: #141464;
+      border: none;
+      border-radius: 45px;
+      box-shadow: 0px 8px 15px rgba(0, 0, 0, 0.1);
+      transition: all 0.3s ease 0s;
+      cursor: pointer;
+      outline: none;
+      display: inline-block;
+      text-align: center;
+      margin-top: 50px;
+      margin-bottom: 50px;
+    }
+
+    .btn:hover {
+      background-color: #141464;
+      box-shadow: 0px 15px 20px rgba(25, 67, 173, 0.4);
+      color: #fff;
+      transform: translateY(-7px);
+    }
+
+    .btn:active {
+      transform: translateY(-1px);
+    }
+
+    h1 {
+      font-size: 24px;
+    }
+
+
+    h2 {
+      font-size: 18px;
+    }
+
+    h3 {
+      font-size: 16px;
+      margin-bottom: 0;
+    }
+
+    .system {
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+    }
+
+    .systemimage {
+      max-width: auto;
+      max-height: 60px;
+    }
+
+  </style>
+  <title>Email Template</title>
+</head>
+<body>
+<div class="container">
+  <div class="header">
+    <img src="https://bconnect.chat/wp-content/uploads/2024/08/Test.png" alt="Test Image" />
+  </div>
+  <div class="content">
+    <p><b>Hi ${First_Name},</b></p>
+    <p>Wij zijn blij dat jij ons team komt versterken als operator! De komende periode zullen wij jou gaan opleiden om
+      zelfstandig aan de slag te kunnen gaan. In deze outline vind je het programma dat wij met jou gaan doorlopen.</p>
+
+    <p>In totaal zullen wij 6 trainingen met jou doorlopen om je goed voor te bereiden om zelfstandig te kunnen gaan
+      chatten. Per training kun je precies zien wat er van je wordt verwacht en welke accounts je dient door te
+      nemen.</p>
+
+    <p>De trainingen zijn opgebouwd uit 3 verschillende onderdelen:</p>
+
+    <ul>
+      <li>Online videotraining</li>
+      <li>Voorbereiden van accounts</li>
+      <li>Live training</li>
+    </ul>
+    <hr>
+    <h1>Wat wordt er elke training van je verwacht?</h1>
+
+    <h2>Online videotraining</h2>
+    <p>Elke training begint met het bekijken van de online trainingen in Zoho People. In deze video’s geven wij de
+      informatie die je nodig hebt om de basis te leggen voor het chatten. Deze video’s gaan over de systemen die we
+      gebruiken, de technieken en achtergrondinformatie over de klanten waarvoor we chatten.</p>
+
+    <p>Voor elke live training wordt verwacht dat je de online videotraining hebt doorlopen en de informatie ook kan
+      toepassen in de chats.</p>
+
+    <h2>Voorbereiden accounts</h2>
+    <P>Om goed te kunnen chatten voor onze klanten is kennis van deze klanten erg belangrijk. Voor elke training wordt
+      verwacht dat je een aantal accounts doorneemt, zodat je op de hoogte bent van de basiskennis. Voor deze kennis
+      maken we gebruik van de one-pager, de kennisbank en de website van de klant.</P>
+
+    <p>De one-pagers zijn terug te vinden in de online omgeving, Zoho People.</p>
+
+    <h2>Live training</h2>
+    <p>Na het volgen van de online training en het voorbereiden van de accounts volgt de live training, waarin je onder
+      begeleiding echte chats gaat behandelen. Tijdens deze live trainingen bereiden we je voor om straks zelfstandig te
+      gaan chatten en de websitebezoekers van onze opdrachtgevers goed verder te kunnen helpen.</p>
+
+    <p>Zorg dat je elke live training goed voorbereid voor de dag komt, zodat wij de trainingstijd effectief kunnen
+      benutten.</p>
+
+    <p>Na het voltooien van de opleiding ga je aan de slag als newbie. Je krijgt een team lead toegewezen die jou verder
+      gaat helpen om een betere operator te worden. Bij het behalen van de doelstellingen word je automatisch operator
+      en kom je in aanmerking voor aantrekkelijke bonussen. Wij kijken uit naar een leuke samenwerking.</p>
+
+    <hr>
+
+    <h1>Programma's</h1>
+
+    <div class="system"><img class="systemimage" src="https://bconnect.chat/wp-content/uploads/2024/08/People_93e89cce-8649-4268-b6a8-40c3ee0652c9.webp" /> <h2 class="systemheader">Zoho People</h2></div>
+      <p>Dit is het HR-programma. In dit programma borgen we diverse zaken, waaronder jouw onboardingtraject en
+        personeelszaken. Hierin worden ook video's geplaatst over belangrijke updates en specifieke trainingen voor onze
+        opdrachtgevers of bepaalde branches.</p>
+
+    <div class="system"><img class="systemimage" src="https://bconnect.chat/wp-content/uploads/2024/08/Group.png" /><h2>Zoho Shifts</h2></div>
+    <p>Zoho Shifts is het programma dat gebruikt wordt voor het inplannen van de diensten. Hierin kun jij je
+      beschikbaarheid invullen, inklokken voor jouw dienst en je rooster bekijken.</p>
+
+
+    <div class="system"><img class="systemimage" src="https://bconnect.chat/wp-content/uploads/2024/08/Logo.png" /> <h2>Bconnect Systemen</h2> </div>
+    <p>Dit zijn de systemen waarmee we chatten, data bijhouden en feedback geven.</p>
+    <h3>ChatRocket - <a href="https://chat.bconnectnederland.nl">https://chat.bconnectnederland.nl</a></h3>
+    <p style="margin-top:0">De ChatRocket is het chatplatform van Bconnect. Hier worden alle chats gevoerd.</p>
+    <h3>Kennisbank - <a href="https://kb.bconnect.chat"> https://kb.bconnect.chat/ </a> </h3>
+    <p style="margin-top:0"> De kennisbank is het hart van de organisatie. Je vindt hier een overzicht van alle klanten van Bconnect en de
+      werkwijzen en FAQ's die hierbij horen. Alle informatie die jij als operator nodig hebt, vind je dus in de
+      kennisbank.</p>
+    <h3>Analytics - <a href="https://analytics.bconnectnederland.nl">https://analytics.bconnectnederland.nl</a></h3>
+    <p style="margin-top:0">In analytics vind je alle resultaten van de door jou gevoerde chats en de chats van andere operators in jouw
+      team. Denk hierbij aan het aantal chats, je percentage leads, total score en meer!</p>
+    <h3>Support systeem - <a href="https://support.bconnectnederland.nl">https://support.bconnectnederland.nl</a></h3>
+    <p style="margin-top:0">In het support systeem vind je alle gevoerde chats terug die jij hebt gevoerd. Daarnaast is dit ook de plek waar
+      jij chats beoordeeld met een neutrale of slechte rating en waar jij feedback krijgt van jouw team lead.</p>
+
+    <hr>
+
+    <h2>Inloggegevens</h2>
+    <p><b>Username</b>: ${FirstName}.${LastName}</p>
+
+    <p>Bijvoorbeeld: Bconnect.chat of Bconnect.vandechat</p>
+
+    <p>Voor de systemen Zoho People en Shifts is jouw wachtwoord gelijk aan het wachtwoord van jouw e-mail. Voor de
+      systemen van Bconnect heb jij een mail gehad om een password in te stellen.</p>
+
+
+    <h1 style="margin-top: 50px">Dus, ben jij er klaar voor...</h1>
+
+    <div style="text-align:center">
+      <a href="${EmployeeOnboardingURL}" class="btn">Start onboarding</a>
+    </div>
+  </div>
+  <div class="footer">
+    <p>&copy; 2024 Bconnect. All rights reserved.</p>
+  </div>
+</div>
+</body>
+</html>
